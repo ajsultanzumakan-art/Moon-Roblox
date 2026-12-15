@@ -209,7 +209,7 @@ private fun EditorScreen(code: String, onCodeChange: (String) -> Unit) {
     OutlinedTextField(
         value = code,
         onValueChange = onCodeChange,
-        modifier = Modifier.fillMaxWidth().weight(1f),
+        modifier = Modifier.fillMaxWidth().height(280.dp),
         minLines = 12,
         colors = OutlinedTextFieldDefaults.colors(
             focusedBorderColor = MoonPurple,
